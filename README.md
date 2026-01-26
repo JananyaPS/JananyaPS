@@ -1,16 +1,16 @@
-<h2 align="center">Hi, I'm Jananya Harshni 👋</h2>
+<h2 align="center">Hi, I'm Jananya Harshni </h2>
 
 <p align="center">
-🎓 MS Data Science @ ASU  
+MS Data Science @ ASU  
 <br>
-💡 ML Engineering • Data Science • Distributed Analytics • Ranking Systems • Data Analytics  
+ML Engineering • Data Science • Distributed Analytics • Ranking Systems • Data Analytics  
 <br>
-📍 Tempe, AZ • Seeking Summer 2026 ML/Data Science Internships
+Tempe, AZ • Seeking Summer 2026 ML/Data Science Internships
 </p>
 
 ---
 
-## 🚀 About Me  
+## About Me  
 Graduate student at ASU specializing in **production-style machine learning**, with hands-on experience building:
 
 - Learning-to-Rank (LTR) pipelines  
@@ -23,7 +23,7 @@ I enjoy turning raw data into reliable, scalable ML systems that deliver measura
 
 ---
 
-## 🔥 Featured Projects  
+## Featured Projects  
 
 ### **Content Recommendation Ranking System**
 Production-style LTR pipeline with offline training + online scoring.  
@@ -49,7 +49,7 @@ Beginner-friendly archive showing my early journey in EDA, ML basics, NLP, and d
 
 ---
 
-## 🧰 Skills
+## Skills
 
 **Machine Learning:** Scikit-learn, LightGBM, XGBoost, LSTM, ARIMA, Prophet  
 **Ranking & Recsys:** LTR, LambdaMART, feature pipelines, evaluation  
@@ -61,20 +61,20 @@ Beginner-friendly archive showing my early journey in EDA, ML basics, NLP, and d
 
 ---
 
-## 🎓 Education  
+## Education  
 **Arizona State University**  
 *M.S. Data Science (Decision & Computing Analytics)*
 
 ---
 
-## 📬 Contact  
-📧 **psjharshni@gmail.com**  
-🔗 **LinkedIn:** https://www.linkedin.com/in/jananya-harshni-74718b261/   
-🔗 **GitHub:** github.com/JananyaPS  
+## Contact  
+**psjharshni@gmail.com**  
+**LinkedIn:** https://www.linkedin.com/in/jananya-harshni-74718b261/   
+**GitHub:** github.com/JananyaPS  
 
 ---
 
 <p align="center">
-✨ This profile reflects my journey from first principles → production-ready ML systems.  
+This profile reflects my journey from first principles → production-ready ML systems.  
 Always open to collaborations, internships, and research opportunities.
 </p>
